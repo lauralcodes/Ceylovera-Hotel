@@ -94,6 +94,7 @@ selectButtons.forEach(button => {
 const bookingBtn = document.querySelector(".booking-btn");
 const bookingSection = document.getElementById("booking-section");
 const confirmation = document.getElementById("booking-confirmation");
+const confirmationInfo = document.getElementById("booking-info");
 const pageHeading = document.getElementById("booking-page-id");
 
 
@@ -126,7 +127,7 @@ bookingBtn.addEventListener("click", () => {
 
     confirmation.style.display = "block"; // Show confirmation message
 
-    confirmation.innerHTML = `
+    confirmationInfo.innerHTML = `
         <h2>Your booking is confirmed!</h2>
         <p>
             <strong>Name:</strong> ${name}<br>
@@ -137,15 +138,14 @@ bookingBtn.addEventListener("click", () => {
             <strong>Check-in:</strong> ${checkIn}<br>
             <strong>Check-out:</strong> ${checkOut}
         </p>
-        <button id="download-confirmation">Download Confirmation</button>
         `;
 
 });
 
+const downloadBtn = document.getElementById("download-confirmation");
 // Downloading booking confirmation
    downloadBtn.addEventListener("click", () => {
-        const downloadBtn = document.getElementById("download-confirmation");
-        html2pdf().from(downloadBtn).save("BookingConfirmation.pdf");
+        html2pdf().from(confirmationInfo).save("BookingConfirmation.pdf");
     });
 
 // Thank you message after submitting the feedback form
