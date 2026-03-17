@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div>
+        <nav class="nav-bar">
+            <div class="logo">
+                <img src="resources/logo.png" alt="Ceylovera Hotel Logo">
+            </div>
+
+
+            <ul>
+                <li> <a href="index.html"> Home </a> </li>
+                <li> <a href="bookinng.html"> Bookings</a> </li>
+                <li> <a href="gallery.html"> Gallery </a> </li>
+                <li> <a href="contactus.html"> Contact us </a> </li>
+                <li> <a href="feedback.html"> Reviews </a> </li>
+            </ul>
+        </nav>
+    </div>
+
+    <h1 class="page-heading" id="booking-page-id">
+        Book your stay with us
+    </h1>
+
+    <div id="booking-section">
+        <div class="booking-bar">
+            <div class="add-guests">
+
+                <label for="Guests"> Add Guests </label>
+                <label for="adults"> Adults (Includes children over 12 years) </label>
+                <div class="counter">
+                    <button id="minus-adults">-</button>
+                    <input type="text" id="adults" value="1" readonly>
+                    <button id="plus-adults">+</button>
+                </div>
+
+                <label for="chlidren"> Children </label>
+                <div class="counter">
+                    <button id="minus-children">-</button>
+                    <input type="text" id="children" value="1" readonly>
+                    <button id="plus-children">+</button>
+                </div>
+            </div>
+
+
+            <div class="select-dates">
+                <label for="dates"> Select Dates </label> <br>
+                <label for="check-in-date"> Check in</label>
+                <input type="date" id="add-check-in-date">
+
+                <label for="checking-out-date"> Check out</label>
+                <input type="date" id="add-check-out-date">
+            </div>
+
+            <div class="contact-details">
+                <form>
+                    <label for="name"> Name : </label>
+                    <input type="text" id="name">
+                    <label for="email"> E-mail: </label>
+                    <input type="text" id="email">
+                    <label for="tel"> Telephone No: </label>
+                    <input type="text" id="tel">
+                </form>
+            </div>
+
+        </div>
+
+        <h3> Choose your stay</h3>
+        <div class="room-selection">
+            <div class="room-card">
+                <img src="resources/standard room.png" alt="standard Room">
+                <div class="room-info">
+                    <h3>Standard Room</h3>
+                    <ul class="room-package">
+                        <li> 1-2 guests</li>
+                        <li> 2 single beds or Queen bed</li>
+                        <li> Wardrobe</li>
+                        <li> Mini fridge</li>
+                        <li> Tea / coffee maker</li>
+                        <li> Smart TV</li>
+                        <li> Air conditioner</li>
+                        <li> Private bathroom with hot shower</li>
+                        <li> Wi-Fi</li>
+                        <li> Price starts from 1500 SEK</li>
+                    </ul>
+
+                    <button class="select-room">Select</button>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <img src="resources/deluxe room.png" alt="Deluxe Room">
+                <div class="room-info">
+                    <h3>Deluxe Room</h3>
+                    <ul class="room-package">
+                        <li> 2 guests</li>
+                        <li> King bed or Queen bed</li>
+                        <li> Balcony with ocean view</li>
+                        <li> Mini fridge</li>
+                        <li> Tea / coffee maker</li>
+                        <li> Smart TV</li>
+                        <li> Private bathroom with hot shower</li>
+                        <li> Free breakfast</li>
+                        <li> Wi-Fi</li>
+                        <li> Price starts from 2000 SEK</li>
+                    </ul>
+                </div>
+
+                <button class="select-room">Select</button>
+            </div>
+
+            <div class="room-card">
+                <img src="resources/suite room.png" alt="suite Room">
+                <div class="room-info">
+                    <h3>Suite Room</h3>
+                    <ul class="room-package">
+                        <li> 2-4 guests</li>
+                        <li> King bed</li>
+                        <LI> Separate bedroom and living room</LI>
+                        <li> Large balcony with ocean view</li>
+                        <li> Mini bar and Coffee machine</li>
+                        <li> Smart TV in living area</li>
+                        <li> Private bathroom with bath tub</li>
+                        <li> Premium breakfast</li>
+                        <li> Work desk</li>
+                        <li> Price starts from 2500 SEK</li>
+                    </ul>
+
+                    <div class="select-room-btn">
+                        <button class="select-room">Select</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="booking-btn-container">
+            <button class="booking-btn" id="confrim-booking-btn">Book Now</button>
+        </div>
+
+    </div>
+
+    <div id="booking-confirmation">
+         <button id="download-confirmation">Download Confirmation</button>
+    
+    </div>
+
+
+    <br> <br>
+
+
+
+
+    <footer>
+        <p>© 2026 Ceylovera Hotel. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="script.js"></script>
+    
+
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <div>
+            <nav class="nav-bar">
+                <div class="logo">
+                    <img src="resources/logo.png" alt="Ceylovera Hotel Logo">
+                </div>
+
+                <ul>
+                    <li> <a href="index.html"> Home </a> </li>
+                    <li> <a href="bookinng.html"> Bookings</a> </li>
+                    <li> <a href="gallery.html"> Gallery </a> </li>
+                    <li> <a href="contactus.html"> Contact us </a> </li>
+                    <li> <a href="feedback.html"> Reviews </a> </li>
+                </ul>
+            </nav>
+        </div>
+
+
+    <div class="feedback-container">
+    <h2>Your feedback is very important to us</h2>
+
+    <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="rating">Rating</label>
+        <select id="rating">
+            <option value="">Select rating</option>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+            <option>Poor</option>
+        </select>
+
+        <label for="message">Your Feedback</label>
+        <textarea id="message" rows="4" placeholder="Share your experience..."></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <p id="thankYouMsg"></p>
+</div>
+
+    
+
+
+
+
+    <footer>
+        <p>© 2026 Ceylovera Hotel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
