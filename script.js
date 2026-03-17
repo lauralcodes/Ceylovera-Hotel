@@ -128,13 +128,15 @@ bookingBtn.addEventListener("click", () => {
 
     confirmation.innerHTML = `
         <h2>Your booking is confirmed!</h2>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Contact No:</strong> ${tel}</p>
-        <p><strong>Room:</strong> ${selectedRoomType}</p>
-        <p><strong>Total Guests:</strong> ${totalGuests}</p>
-        <p><strong>Check-in:</strong> ${checkIn}</p>
-        <p><strong>Check-out:</strong> ${checkOut}</p>
+        <p>
+            <strong>Name:</strong> ${name}<br>
+            <strong>Email:</strong> ${email}<br>
+            <strong>Contact No:</strong> ${tel}<br>
+            <strong>Room:</strong> ${selectedRoomType}<br>
+            <strong>Total Guests:</strong> ${totalGuests}<br>
+            <strong>Check-in:</strong> ${checkIn}<br>
+            <strong>Check-out:</strong> ${checkOut}
+        </p>
         <button id="download-confirmation">Download Confirmation</button>
         `;
 
